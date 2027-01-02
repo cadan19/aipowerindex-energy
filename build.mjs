@@ -38,6 +38,7 @@ const SITE_CFG = {
       { label: "Map & Ledger", href: "#ledger" },
       { label: "FirmPower Hub", href: "https://firmpower.org/" },
       { label: "BESS Report", href: "https://bess.report/" },
+      { label: "GridQueue", href: "https://gridqueue.org/" },
       { label: "Inquiries & NDA", href: "#inquiry" },
       { label: "RSS Feed", href: "/feed.xml" },
       { label: "Verify Offline", href: "https://github.com/cadan19/firmpower-verify" },
@@ -434,6 +435,7 @@ function renderShell({ title, description, canonicalPath, jsonLd, extraHead = ""
     renderAnchor(SITE_MODE === "hub" ? "/" : "https://firmpower.org/", "firmpower.org"),
     renderAnchor(SITE_MODE === "aipi" ? "/" : "https://aipowerindex.energy/", "aipowerindex.energy"),
     renderAnchor(SITE_MODE === "bess" ? "/" : "https://bess.report/", "bess.report"),
+    renderAnchor("https://gridqueue.org/", "gridqueue.org"),
   ].join(" &middot; ");
   return `<!DOCTYPE html>
 <html lang="en">
